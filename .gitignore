@@ -1,0 +1,56 @@
+# Database configuration and sensitive files
+config/database.php
+*.log
+logs/
+
+# Vendor dependencies
+vendor/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node modules (if any)
+node_modules/
+
+# Uploaded files
+uploads/
+*.xlsx
+*.xls
+
+# PHP sessions
+session/
+
+# Cache files
+cache/
+*.cache
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Composer
+composer.lock
+
+# XAMPP specific
+/xampp/
+/apache/
+/mysql/

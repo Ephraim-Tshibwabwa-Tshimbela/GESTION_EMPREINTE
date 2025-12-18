@@ -1,0 +1,14 @@
+{
+    "name": "faculte/faculte-app",
+    "description": "Application de gestion de la faculté",
+    "type": "project",
+    "require": {
+        "phpoffice/phpspreadsheet": "^3.5"
+    },
+    "config": {
+        "platform-check": false,
+        "allow-plugins": {
+            "composer/package-versions-deprecated": true
+        }
+    }
+}
